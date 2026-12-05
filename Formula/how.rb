@@ -1,8 +1,8 @@
 class How < Formula
   desc "Local-context command assistant and explainer using only installed tools"
   homepage "https://github.com/msjurset/how"
-  url "https://github.com/msjurset/how/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "cda97e1502f4b9e449f5a055920b972af85a956f8dcbb15de596b34510b9215c"
+  url "https://github.com/msjurset/how/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "9803762c9aa608d2ce18b6e8191334a282c1e8e8549718bc21ac650b948bd3f4"
   license "MIT"
 
   depends_on "go" => :build
