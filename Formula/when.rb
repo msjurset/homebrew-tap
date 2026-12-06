@@ -1,8 +1,8 @@
 class When < Formula
   desc "Zero-dependency local timeline, timestamp, schedule, and expiration inspector"
   homepage "https://github.com/msjurset/when"
-  url "https://github.com/msjurset/when/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "df0a6e3c82085f9cf5fa5f61c439e2087880fff0efae516edbc17a967adfc7ac"
+  url "https://github.com/msjurset/when/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "dff40c059057bca3f9cd77d8915e0bebeb9ca5387fcb4d148fb08711c1bd5af6"
   license "MIT"
 
   depends_on "go" => :build
