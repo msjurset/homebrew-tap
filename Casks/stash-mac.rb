@@ -1,6 +1,6 @@
 cask "stash-mac" do
-  version "1.11.7"
-  sha256 "333632e901059339187e2f4b5bf52e51a755de78b0d2c8a52efb028c50025c02"
+  version "1.12.0"
+  sha256 "247de83e58290fe980a6129325442968553e3fb4e5c19126049cb55445be2004"
 
   url "https://github.com/msjurset/stash-mac/releases/download/v#{version}/Stash-#{version}.zip"
   name "Stash"

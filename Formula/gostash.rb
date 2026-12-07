@@ -1,15 +1,16 @@
 class Gostash < Formula
   desc "Store, organize, and retrieve links, files, snippets, images, and emails"
   homepage "https://github.com/msjurset/gostash"
-  url "https://github.com/msjurset/gostash/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "696872d747d967f64cf61bd3f40ae0bc07a50f36917ed70e8257077bdf061780"
+  url "https://github.com/msjurset/gostash/archive/refs/tags/v1.7.0.tar.gz"
+  sha256 "e06bb0e672081b9ad464b2f41342d299e9170165977e7dc3d5ebf0383decfd1d"
   license "MIT"
 
   depends_on "go" => :build
 
   def install
-    ldflags = "-X main.version=#{version}"
-    system "go", "build", *std_go_args(ldflags:), "./cmd/stash"
+    ldflags = "-s -w -X main.version=#{version}"
+    system "go", "generate", "./internal/manpage/"
+    system "go", "build", *std_go_args(ldflags:), "-trimpath", "-o", bin/"stash", "./cmd/stash"
     man1.install "stash.1"
     zsh_completion.install "completions/stash.zsh" => "_stash"
     bash_completion.install "completions/stash.bash" => "stash"
